@@ -1,0 +1,8 @@
+{
+  "label": "아키텍처",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Multi-Agent System의 아키텍처 설계"
+  }
+}

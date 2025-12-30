@@ -1,0 +1,8 @@
+{
+  "label": "배포 가이드",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Kubernetes 및 Docker 배포 가이드"
+  }
+}
